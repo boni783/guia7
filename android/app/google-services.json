@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "251467695853",
+    "project_id": "prueva1-7265b",
+    "storage_bucket": "prueva1-7265b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:251467695853:android:1fc34f74aac51cc7ae2ee4",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCvK_tMj099sl5u7bxnDGmd6TG0NqyY9Kw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
